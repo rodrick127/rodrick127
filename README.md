@@ -1,1 +1,0 @@
-StrideON</h3>
